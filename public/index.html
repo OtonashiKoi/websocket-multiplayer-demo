@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multiplayer Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    #top { padding: 12px; background:#222; color: #fff; display:flex; gap:8px; align-items:center }
+    #canvas { background: #f3f3f3; display:block; margin:0 auto; }
+    #players { padding:12px; }
+    input { padding:6px }
+    button { padding:6px }
+  </style>
+</head>
+<body>
+  <div id="top">
+    <label>名稱: <input id="name" placeholder="Player" /></label>
+    <label>顏色: <input id="color" type="color" value="#0077cc" /></label>
+    <button id="join">Join</button>
+    <div style="flex:1"></div>
+    <div id="status">離線</div>
+  </div>
+
+  <canvas id="canvas" width="800" height="500"></canvas>
+  <div id="players"></div>
+
+  <script src="/game-client.js"></script>
+</body>
+</html>
